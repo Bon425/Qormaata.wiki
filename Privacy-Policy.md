@@ -1,9 +1,9 @@
 # Privacy Policy of our Mobile Application
 
-Your privacy is very important to us. This Privacy Policy applies to "**Qormaata Biyyoolessaa**" Android Mobile application. 
+Your privacy is very important to us. This Privacy Policy applies to "**Qormaata Biyyoolessaa**" Android Mobile Application. 
 You agree to this privacy policy by installing and using our Application. Please do not install or use our Application if you do not agree with this privacy policy.
 
-This Privacy policy agreement is between you and "Qormaata Biyyoolessaa" only, and not with the Google play or operating system of your mobile device (e.g. Android, iOS or Microsoft).
+This Privacy Policy agreement is between you and "Qormaata Biyyoolessaa" only, and not with the Google Play or Operating System of your mobile device (e.g. Android, iOS or Microsoft Windows phone OS).
 
 This is our privacy policy and content to make you aware of the proper conditions of the use of this Application. We reserve the right to modify this Privacy Policy from time to time, so please review it frequently. Your continued use of our Application will signify your acceptance of the changes to this Privacy Policy.
 
@@ -47,9 +47,10 @@ These Services do not address anyone under the age of 13. Developers of "Qormaat
 # What are my opt-out rights?
 
 There are multiple opt-out options for users of this Application
+
 Opt-out by uninstalling the Application: You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network. 
 
-# Changes to This Privacy Policy
+# Changes to this Privacy Policy
 
 This Privacy Policy may be updated from time to time for any reason. We will notify you of any changes to our Privacy Policy by posting the new Privacy Policy here. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
