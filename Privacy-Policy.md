@@ -1,4 +1,4 @@
-# Privacy Policy of our Mobile Application
+# Privacy Policy of Our Mobile Application
 
 Your privacy is very important to us. This Privacy Policy applies to "**Qormaata Biyyoolessaa**" Android Mobile Application. 
 You agree to this privacy policy by installing and using our Application. Please do not install or use our Application if you do not agree with this privacy policy.
